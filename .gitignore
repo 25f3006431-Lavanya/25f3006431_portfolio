@@ -1,0 +1,6 @@
+debug.log
+temp.tmp
+temp.txt
+touch debug.log
+touch temp.txt
+touch notes.tmp
